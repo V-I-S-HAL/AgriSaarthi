@@ -1,0 +1,44 @@
+server:
+  port: 8081
+  servlet:
+    session:
+      timeout: 2h
+      cookie:
+        http-only: true
+        same-site: lax
+        name: KISAN_SESSIONID
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://ep-plain-frog-b39dr6yj-pooler.c-4.ap-southeast-1.aws.neon.tech:5432/neondb?sslmode=require}
+    username: ${DB_USER:neondb_owner}
+    password: ${DB_PASSWORD:npg_EW6noMA1mbzZ}
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+    baseline-version: 0
+    locations: classpath:db/migration
+  jpa:
+    hibernate:
+      ddl-auto: ${HIBERNATE_DDL_AUTO:validate}
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+    open-in-view: false
+  thymeleaf:
+    cache: false
+    prefix: classpath:/templates/
+    suffix: .html
+
+advisory-service:
+  url: ${ADVISORY_URL:http://localhost:8082}
+
+internal:
+  service:
+    secret: ${INTERNAL_SERVICE_SECRET:kisan-agri-secure-internal-secret-key-2026}

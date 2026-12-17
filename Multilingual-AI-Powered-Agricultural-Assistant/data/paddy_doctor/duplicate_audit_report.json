@@ -1,0 +1,31 @@
+{
+  "total_images_analyzed": 500,
+  "exact_duplicates_count": 4,
+  "exact_duplicates": [
+    {
+      "duplicate": "images/bacterial_leaf_blight/paddy_0_000010.jpg",
+      "original": "images/bacterial_leaf_blight/paddy_0_000005.jpg",
+      "class_dupe": "bacterial_leaf_blight",
+      "class_orig": "bacterial_leaf_blight"
+    },
+    {
+      "duplicate": "images/bacterial_leaf_blight/paddy_0_000044.jpg",
+      "original": "images/bacterial_leaf_blight/paddy_0_000019.jpg",
+      "class_dupe": "bacterial_leaf_blight",
+      "class_orig": "bacterial_leaf_blight"
+    },
+    {
+      "duplicate": "images/bacterial_panicle_blight/paddy_2_000130.jpg",
+      "original": "images/bacterial_panicle_blight/paddy_2_000126.jpg",
+      "class_dupe": "bacterial_panicle_blight",
+      "class_orig": "bacterial_panicle_blight"
+    },
+    {
+      "duplicate": "images/normal/paddy_8_000414.jpg",
+      "original": "images/normal/paddy_8_000400.jpg",
+      "class_dupe": "normal",
+      "class_orig": "normal"
+    }
+  ],
+  "unique_exact_images": 496
+}
